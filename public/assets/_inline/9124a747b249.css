@@ -1,0 +1,7 @@
+
+	@media(max-width: 1024px){
+		footer.f1genz-genz-footer, .f1genz-genz-footer{ padding-bottom: 65px; }
+	}
+	@media(max-width: 360px){
+		footer.f1genz-genz-footer, .f1genz-genz-footer{ padding-bottom: 75px; }
+	}

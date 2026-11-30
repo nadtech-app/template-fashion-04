@@ -1,0 +1,3 @@
+
+	.section-title-all > span{ padding-left: 27.5px; }
+	.section-title-all > span:before{ background: var(--image_title) left center / cover no-repeat; display: block !important; }
