@@ -1,0 +1,7 @@
+import Link from "next/link";
+
+const links = [["Giới thiệu", "/gioi-thieu-1"], ["Cửa hàng", "/pages/he-thong-cua-hang"], ["Journal", "/blogs/tin-hieu-tu-f1genz"], ["Liên hệ", "/pages/lien-he"], ["Chính sách giao hàng", "/pages/chinh-sach-giao-hang"], ["Đổi trả", "/pages/chinh-sach-doi-tra"]];
+
+export function Footer() {
+  return <footer className="bg-[#111116] text-white"><div className="mx-auto grid max-w-[1280px] gap-10 px-5 py-14 md:grid-cols-3"><div><img src="/images/shop_footer_logo.webp" alt="GENZ" className="mb-5 h-10 w-auto" /><p className="max-w-sm text-sm leading-7 text-white/60">Thiết kế hiệu năng cho nhịp sống thành thị. Gear kỹ thuật, phom dáng rõ ràng và tín hiệu riêng cho thế hệ số.</p></div><div><h2 className="mb-4 text-sm font-bold uppercase tracking-[.16em] text-[#c9ff3e]">Khám phá</h2><ul className="grid gap-3 text-sm text-white/70">{links.map(([label, href]) => <li key={href}><Link href={href} className="hover:text-white">{label}</Link></li>)}</ul></div><div><h2 className="mb-4 text-sm font-bold uppercase tracking-[.16em] text-[#c9ff3e]">Crew GENZ</h2><p className="text-sm leading-7 text-white/70">0859.571.638<br />nad.duyna@gmail.com<br />Mở cửa từ 9h đến 21h mỗi ngày</p><Link className="mt-4 inline-block text-sm underline" href="/pages/lien-he">Liên hệ crew</Link></div></div><div className="border-t border-white/10 px-4 py-5 text-center text-xs text-white/50">© 2026 GENZ · Design &amp; development by <a href="https://nadtech.app/" className="text-white">NAD</a></div></footer>;
+}
