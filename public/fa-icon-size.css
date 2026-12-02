@@ -1,0 +1,64 @@
+/* Generated: carries theme svg sizing/colour over to Font Awesome <i> icons. */
+.f1genz-genz .f1genz-genz-home__video-play-icon i[class*="fa-"]{font-size:22px !important;color:currentColor !important;line-height:1}
+@media (max-width: 575px){.f1genz-genz .f1genz-genz-home__video-play-icon i[class*="fa-"]{font-size:18px !important;line-height:1}}
+.main-product .main-product-wrap .main-product-right .main-product-share .main-product-share-cta i[class*="fa-"]{font-size:20px;line-height:1}
+.main-product .main-product-wrap .main-product-right .main-product-share .main-product-share-popup .main-product-share-popup-head a i[class*="fa-"]{font-size:32px;line-height:1}
+.main-blog .main-blog-wrap .main-blog-right .main-blog-right-menu .main-blog-right-menu-data li.active>a i[class*="fa-"]{color:var(--color_main2);line-height:1}
+.main-blog .main-blog-wrap .main-blog-right .main-blog-right-menu .main-blog-right-menu-data li a:hover i[class*="fa-"]{color:var(--color_main);line-height:1}
+.main-collection .main-collection-box .main-collection-wrap .shop-filter-choose ul li i[class*="fa-"]{font-size:7.5px;line-height:1}
+.main-collection .main-collection-box .main-collection-wrap .main-collection-head .shop-sort-style .shop-filter-mobile-btn button i[class*="fa-"]{font-size:25px;line-height:1}
+@media (max-width: 1024px){.main-collection .main-collection-wrap.horizontal .main-collection-left .shop-filter-wrap.shop-filter-mobile .head-for-mobile button i[class*="fa-"],.main-collection .main-collection-wrap.vertical .main-collection-left .shop-filter-wrap.shop-filter-mobile .head-for-mobile button i[class*="fa-"],.main-collection .main-collection-wrap.sticky .main-collection-left .shop-filter-wrap.shop-filter-mobile .head-for-mobile button i[class*="fa-"]{font-size:15px;line-height:1}}
+.f1genz-genz .f1genz-genz-collection .shop-filter-mobile-btn i[class*="fa-"]{font-size:0 !important;line-height:1}
+.main-article .main-article-share .main-article-share-cta i[class*="fa-"]{font-size:20px;line-height:1}
+.main-article .main-article-share .main-article-share-popup .main-article-share-popup-head a i[class*="fa-"]{font-size:32px;line-height:1}
+.main-article>.container .main-article-menu label span i[class*="fa-"]{font-size:25px;line-height:1}
+@media (max-width: 1024px){.main-article>.container .main-article-menu label span i[class*="fa-"]{font-size:24px;line-height:1}}
+@media (max-width: 991px){.main-article>.container .main-article-menu label span i[class*="fa-"]{font-size:23px;line-height:1}}
+@media (max-width: 767px){.main-article>.container .main-article-menu label span i[class*="fa-"]{font-size:22px;line-height:1}}
+@media (max-width: 480px){.main-article>.container .main-article-menu label span i[class*="fa-"]{font-size:21px;line-height:1}}
+@media (max-width: 360px){.main-article>.container .main-article-menu label span i[class*="fa-"]{font-size:20px;line-height:1}}
+.main-article>.container .main-article-wrap .main-article-comment .main-article-comment-data .main-article-comment-data-head .main-article-comment-data-head-total i[class*="fa-"]{font-size:20px;color:#6f5948;line-height:1}
+.main-article>.container .main-article-right .main-article-right-menu .main-article-right-menu-data li.active>a i[class*="fa-"]{color:var(--color_main2);line-height:1}
+.main-article>.container .main-article-right .main-article-right-menu .main-article-right-menu-data li a:hover i[class*="fa-"]{color:var(--color_main2);line-height:1}
+.superContent-collection .product-item-luxury .product-item-luxury__tools button i[class*="fa-"]{font-size:17px !important;line-height:1}
+.superContent-collection .product-item-luxury .product-item-luxury__add i[class*="fa-"]{font-size:16px !important;line-height:1}
+.shop-pagination>a:hover i[class*="fa-"],.shop-pagination>span:hover i[class*="fa-"]{color:var(--color2);line-height:1}
+.shop-pagination>a i[class*="fa-"],.shop-pagination>span i[class*="fa-"]{font-size:10px;color:var(--color1);line-height:1}
+.shop-pagination .current:hover i[class*="fa-"]{color:var(--color2);line-height:1}
+body.f1genz-genz .shop-pagination>a i[class*="fa-"],.f1genz-genz .shop-pagination>a i[class*="fa-"]{font-size:0.7rem !important;line-height:1}
+@media (min-width: 1200px){.header-menu-horizontal>nav .menu0 li.active>a i[class*="fa-"]{color:var(--color_main);line-height:1}}
+@media (min-width: 1200px){.header-menu-horizontal>nav .menu0>li>a:hover i[class*="fa-"]{color:var(--color_main);line-height:1}}
+@media (min-width: 1200px){.header-menu-horizontal>nav .menu0>li:not(.isMega) .menu1 li>a:hover i[class*="fa-"]{color:var(--color2);line-height:1}}
+@media (max-width: 1200px){.header-menu-horizontal nav .menu0 li a:hover i[class*="fa-"]{color:var(--color_main);line-height:1}}
+@media (max-width: 1200px){.header-menu-horizontal nav .menu0>li.header-menu-horizontal-head button i[class*="fa-"]{font-size:15px;line-height:1}}
+@media (max-width: 1200px){.header-menu-horizontal nav .menu0>li.header-menu-horizontal-foot form button i[class*="fa-"]{font-size:20px;line-height:1}}
+.product-item .product-item-wrap .product-item-detail .shop-wishlist-button-add i[class*="fa-"]{font-size:16px;color:#ff6b6b;line-height:1}
+.product-item .product-item-wrap .product-item-detail .shop-wishlist-button-add:hover i[class*="fa-"]{color:#fff;line-height:1}
+.product-item .product-item-wrap .product-item-detail .shop-compare-button-add i[class*="fa-"]{font-size:16px;line-height:1}
+.product-item .product-item-wrap .product-item-detail .shop-compare-button-add:hover i[class*="fa-"]{color:#fff;line-height:1}
+.product-item .product-item-wrap .product-item-detail .shop-quickview-button i[class*="fa-"]{font-size:16px;line-height:1}
+.product-item .product-item-wrap .product-item-detail .shop-quickview-button:hover i[class*="fa-"]{color:#fff;line-height:1}
+.product-item .product-item-wrap .product-item-detail .product-item-detail-actions button i[class*="fa-"]{font-size:18px;color:#fff;line-height:1}
+.product-item-small .product-item-small-wrap .product-item-small-info .product-item-small-info-action button i[class*="fa-"]{font-size:15px;line-height:1}
+.shop-menu-mobile .shop-menu-mobile-head button i[class*="fa-"]{font-size:15px;line-height:1}
+.shop-menu-mobile .shop-menu-mobile-foot form button i[class*="fa-"]{font-size:20px;line-height:1}
+#shop-modal-contact .modal-dialog .modal-content button.close i[class*="fa-"]{font-size:14px;color:#FFF;line-height:1}
+#shop-modal-contact .modal-dialog .modal-content button.close:hover i[class*="fa-"]{color:#F30;line-height:1}
+.f1genz-genz #shop-modal-contact .modal-dialog .modal-content>.close i[class*="fa-"]{font-size:17px;line-height:1}
+.shop-wishlist-modal .shop-wishlist-modal-head .container button i[class*="fa-"]{font-size:15px;line-height:1}
+.shop-wishlist-modal .shop-wishlist-modal-body .shop-wishlist-button-remove:hover i[class*="fa-"]{color:#F30;line-height:1}
+.shop-compare-modal .shop-compare-modal-head .container button i[class*="fa-"]{font-size:15px;line-height:1}
+.shop-compare-modal .shop-compare-modal-body .shop-compare-button-remove:hover i[class*="fa-"]{color:#F30;line-height:1}
+.product-item-compare .product-item-compare-action button i[class*="fa-"]{font-size:15px;line-height:1}
+.f1genz-genz .popup-noti .icon i[class*="fa-"],.f1genz-genz .f1genz-genz-popnoti__trigger i[class*="fa-"]{font-size:18px !important;color:var(--f1genz-genz-ink) !important;line-height:1}
+.popup-noti .icon i[class*="fa-"]{font-size:20px;color:#ffffff;line-height:1}
+.popup-noti .content .close-popup-noti i[class*="fa-"]{font-size:15px;line-height:1}
+.product-item-luxury .product-item-luxury__tools button i[class*="fa-"]{font-size:18px;line-height:1}
+.product-item-luxury .product-item-luxury__add i[class*="fa-"]{font-size:17px;line-height:1}
+.f1genz-genz .f1genz-genz-header__desktop-menu .menu0>li.hasChild>.menu-child-toggle i[class*="fa-"]{font-size:10px;color:currentColor !important;line-height:1}
+.f1genz-genz .f1genz-genz-header__desktop-menu .menu0 a:hover i[class*="fa-"],.f1genz-genz .header-menu-horizontal .menu0 a:hover i[class*="fa-"]{color:currentColor !important;line-height:1}
+.f1genz-genz .f1genz-genz-header__desktop-menu .menu0>li:not(.isMega)>.menu1 .menu-child-toggle i[class*="fa-"],.f1genz-genz .f1genz-genz-header__desktop-menu .menu0>li:not(.isMega)>.menu1 .menu2 .menu-child-toggle i[class*="fa-"]{font-size:12px;color:currentColor !important;line-height:1}
+.f1genz-genz .f1genz-genz-mobile-menu .menu-child-toggle i[class*="fa-"]{font-size:9px !important;line-height:1}
+.f1genz-genz .f1genz-genz-mobile-menu .menu1 .menu-child-toggle i[class*="fa-"],.f1genz-genz .f1genz-genz-mobile-menu .menu2 .menu-child-toggle i[class*="fa-"],.f1genz-genz .f1genz-genz-mobile-menu .menu3 .menu-child-toggle i[class*="fa-"]{font-size:8px !important;line-height:1}
+.f1genz-genz .fancybox__container .is-close-btn:hover i[class*="fa-"],.f1genz-genz .fancybox__container .is-close-btn:focus-visible i[class*="fa-"],.f1genz-genz .fancybox__container .carousel__button.is-close:hover i[class*="fa-"],.f1genz-genz .fancybox__container .carousel__button.is-close:focus-visible i[class*="fa-"],.f1genz-genz .fancybox__container .f-button.is-close-btn:hover i[class*="fa-"],.f1genz-genz .fancybox__container .f-button.is-close-btn:focus-visible i[class*="fa-"],.f1genz-genz .fancybox__container [data-fancybox-close]:hover i[class*="fa-"],.f1genz-genz .fancybox__container [data-fancybox-close]:focus-visible i[class*="fa-"]{color:var(--f1genz-genz-lime) !important;line-height:1}
+.carousel__button i[class*="fa-"]{font-size:var(--carousel-button-svg-height, 50%);line-height:1}
